@@ -1,0 +1,26 @@
+{
+  "kategori": {
+    "Alam": 0,
+    "Budaya": 1,
+    "Pantai": 2,
+    "Sejarah": 3
+  },
+  "kanal_pemesanan": {
+    "Agen": 0,
+    "Loket": 1,
+    "Online": 2
+  },
+  "metode_pembayaran": {
+    "Kartu": 0,
+    "QRIS": 1,
+    "Transfer": 2,
+    "Tunai": 3
+  },
+  "kabupaten": {
+    "Badung": 0,
+    "Denpasar": 1,
+    "Gianyar": 2,
+    "Klungkung": 3,
+    "Tabanan": 4
+  }
+}

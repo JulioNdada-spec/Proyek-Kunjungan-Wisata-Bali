@@ -1,0 +1,4 @@
+uji,hasil
+CHECK jumlah_pengunjung > 0,LULUS - data ditolak
+PRIMARY KEY id_transaksi,LULUS - duplikat ditolak
+NOT NULL tanggal_kunjungan,LULUS - NULL ditolak

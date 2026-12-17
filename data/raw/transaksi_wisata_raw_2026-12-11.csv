@@ -1,0 +1,70 @@
+id_transaksi,tanggal_kunjungan,nama_destinasi,kategori,jumlah_pengunjung,harga_tiket,total_bayar,kanal_pemesanan,metode_pembayaran,kabupaten
+TRX001,2026-12-04,Ubud,Alam,7,25000,175000,Loket,Transfer,Gianyar
+TRX002,2026-11-11,Ubud,Alam,2,25000,50000,Online,Transfer,Gianyar
+TRX003,2026-11-21,Garuda Wisnu Kencana,Budaya,4,130000,520000,Agen,Tunai,Denpasar
+TRX004,2026-11-04,Garuda Wisnu Kencana,Budaya,3,130000,390000,Agen,Tunai,Denpasar
+TRX005,2026-11-12,Pantai Sanur,Alam,4,20000,80000,Loket,QRIS,Denpasar
+TRX006,2026-11-06,Pantai Sanur,Alam,4,15000,60000,Online,QRIS,Denpasar
+TRX007,2026-11-12,Pantai Sanur,Alam,2,20000,40000,Online,Transfer,Denpasar
+TRX008,2026-11-27,Pantai Sanur,Alam,8,15000,120000,Agen,Transfer,Denpasar
+TRX009,2026-11-01,Ubud,Alam,3,25000,75000,Loket,Tunai,Gianyar
+TRX010,2026-12-08,Tanah Lot,Budaya,8,30000,240000,Online,Tunai,Tabanan
+TRX011,2026-11-05,Ubud,Alam,6,20000,120000,Loket,Transfer,Gianyar
+TRX012,2026-11-19,Nusa Penida,Sejarah,6,55000,330000,Loket,Kartu,Klungkung
+TRX013,2026-11-24,Pantai Kuta,Pantai,6,15000,90000,Loket,Transfer,Badung
+TRX014,2026-12-01,Pantai Sanur,Alam,3,15000,45000,Online,QRIS,Denpasar
+TRX015,2026-11-28,Nusa Penida,Sejarah,3,50000,150000,Online,Transfer,Klungkung
+TRX016,2026-11-27,  Ubud  ,Alam,2,25000,50000,Loket,Tunai,Gianyar
+TRX017,2026-11-03,Ubud,Alam,1,20000,20000,Loket,Kartu,Gianyar
+TRX018,2026-11-30,Ubud,Alam,7,25000,175000,Online,Tunai,Gianyar
+TRX019,2026-11-21,Ubud,Alam,7,20000,140000,Agen,Transfer,Gianyar
+TRX020,2026-11-16,Garuda Wisnu Kencana,Budaya,1,130000,130000,Agen,Transfer,Denpasar
+TRX021,2026-12-06,Tanah Lot,Budaya,4,35000,140000,Loket, Transfer ,Tabanan
+TRX022,2026-11-02,Ubud,Alam,2,20000,40000,Agen,QRIS,Gianyar
+TRX023,2026-11-21,Garuda Wisnu Kencana,Budaya,6,125000,750000,Agen,Transfer,Denpasar
+TRX024,2026-11-19,Nusa Penida,Sejarah,8,50000,400000,Loket,Transfer,Klungkung
+TRX025,2026-11-01,Ubud,Alam,5,20000,100000,Loket,Kartu,Gianyar
+TRX026,2026-11-08,Pantai Sanur,Alam,1,25000,25000,Agen,Tunai,Denpasar
+TRX027,2026-11-11,Ubud,Alam,2,25000,50000,Agen,QRIS,Gianyar
+TRX028,2026-12-02,Tanah Lot,Budaya,7,35000,245000,Loket,Kartu,Tabanan
+TRX029,2026-11-18,Pantai Kuta,Pantai,3,10000,30000,Loket,Transfer,Badung
+TRX030,2026-11-06,Ubud,Alam,4,20000,80000,Online,QRIS,Gianyar
+TRX031,2026-11-20,Garuda Wisnu Kencana,Budaya,2,125000,250000,Online,QRIS,Denpasar
+TRX032,2026-11-19,Nusa Penida,Sejarah,7,50000,350000,Agen,Transfer,Klungkung
+TRX033,2026-11-06,Pantai Sanur,Alam,8,25000,200000,Online,QRIS,Denpasar
+TRX034,2026-11-30,Ubud,Alam,4,20000,80000,Loket,Tunai,Gianyar
+TRX035,2026-11-16,Pantai Kuta,Pantai,4,20000,80000,Loket,Tunai,Badung
+TRX036,2026-11-24,Pantai Sanur,Alam,6,20000,120000,Agen,Tunai,Denpasar
+TRX037,2026-11-16,Pantai Sanur,Alam,1,20000,20000,Agen,Transfer,Denpasar
+TRX038,2026-11-08,Pantai Sanur,Alam,7,25000,175000,Loket,Transfer,Denpasar
+TRX039,2026-11-23,Pantai Sanur,Alam,5,20000,100000,Agen,Tunai,Denpasar
+TRX040,2026-11-28,Garuda Wisnu Kencana,Budaya,3,130000,390000,Online,Transfer,Denpasar
+TRX041,2026-11-01,Tanah Lot,Budaya,4,30000,120000,Loket,Kartu,Tabanan
+TRX042,2026-12-09,Tanah Lot,Budaya,7,30000,210000,Agen,Tunai,Tabanan
+TRX043,2026-11-01,Pantai Kuta,Pantai,6,15000,90000,Online,QRIS,Badung
+TRX044,2026-11-05,Pantai Kuta,Pantai,7,20000,140000,Agen,Transfer,Badung
+TRX045,2026-11-10,Ubud,Alam,4,25000,100000,Loket,Tunai,Gianyar
+TRX046,2026-11-07,Tanah Lot,Budaya,7,30000,210000,Online,QRIS,Tabanan
+TRX047,2026-11-07,Garuda Wisnu Kencana,Budaya,1,125000,125000,Agen,QRIS,Denpasar
+TRX048,2026-11-25,Garuda Wisnu Kencana,Budaya,7,125000,875000,Loket,Tunai,Denpasar
+TRX049,2026-11-24,Ubud,Alam,6,20000,120000,Agen,Kartu,Gianyar
+TRX050,2026-12-02,Pantai Kuta,Pantai,4,15000,60000,Loket,QRIS,Badung
+TRX051,2026-12-08,Pantai Kuta,Pantai,4,15000,60000,Loket,Kartu,Badung
+TRX052,2026-11-08,Pantai Sanur,Alam,6,25000,150000,Agen,Kartu,Denpasar
+TRX053,2026-11-15,Ubud,Alam,2,20000,40000,Online,Tunai,Gianyar
+TRX054,2026-12-02,Ubud,Alam,8,20000,160000,Agen,Kartu,Gianyar
+TRX055,2026-11-09,Nusa Penida,Sejarah,5,45000,225000,Online,QRIS,Klungkung
+TRX056,2026-11-23,Pantai Kuta,Pantai,8,20000,160000,Agen,Tunai,Badung
+TRX057,2026-11-28,Pantai Kuta,Pantai,8,15000,120000,Loket,Transfer,Badung
+TRX058,2026-12-04,Tanah Lot,Budaya,6,30000,180000,Agen,Kartu,Tabanan
+TRX059,2026-11-15,Garuda Wisnu Kencana,Budaya,5,120000,600000,Agen,Transfer,Denpasar
+TRX060,2026-11-26,Tanah Lot,Budaya,2,25000,50000,Online,Kartu,Tabanan
+TRX001,2026-12-04,Ubud,Alam,7,25000,175000,Loket,Transfer,Gianyar
+TRX002,2026-11-11,Ubud,Alam,2,25000,50000,Online,Transfer,Gianyar
+TRX004,2026-11-04,Garuda Wisnu Kencana,Budaya,3,130000,390000,Agen,Tunai,Denpasar
+TRX005,2026-11-12,Pantai Sanur,Alam,4,20000,80000,Loket,QRIS,Denpasar
+TRX007,2026-11-12,Pantai Sanur,Alam,2,20000,40000,Online,Transfer,Denpasar
+TRX008,2026-11-27,Pantai Sanur,Alam,8,15000,120000,Agen,Transfer,Denpasar
+TRX010,2026-12-08,Tanah Lot,Budaya,8,30000,240000,Online,Tunai,Tabanan
+TRX011,2026-11-05,Ubud,Alam,6,20000,120000,Loket,Transfer,Gianyar
+TRX013,2026-11-24,Pantai Kuta,Pantai,6,15000,90000,Loket,Transfer,Badung

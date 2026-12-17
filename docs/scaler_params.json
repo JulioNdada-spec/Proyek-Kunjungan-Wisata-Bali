@@ -1,0 +1,14 @@
+{
+  "jumlah_pengunjung": {
+    "min": 1.0,
+    "max": 8.0
+  },
+  "harga_tiket": {
+    "min": 10000.0,
+    "max": 130000.0
+  },
+  "total_bayar": {
+    "min": 20000.0,
+    "max": 875000.0
+  }
+}

@@ -1,0 +1,6 @@
+langkah,baris_sebelum,baris_sesudah,baris_dihapus
+Hapus ID duplikat,69,60,9
+Validasi tanggal,60,60,0
+Hapus nilai wajib kosong,60,60,0
+Validasi numerik,60,60,0
+Validasi kategori,60,60,0

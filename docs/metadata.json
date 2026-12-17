@@ -1,0 +1,9 @@
+{
+  "nama_dataset": "Dataset Kunjungan Wisata Bali",
+  "versi": "1.0.1",
+  "jumlah_baris": 60,
+  "jumlah_kolom": 26,
+  "sumber": "Data contoh fiktif praktikum",
+  "tanggal_pembuatan": "2026-12-17",
+  "file": "dataset_kunjungan_wisata_v1.0.1.csv"
+}

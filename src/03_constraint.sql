@@ -1,0 +1,4 @@
+-- Constraint sudah didefinisikan pada 01_skema.sql.
+-- Primary key: id_transaksi
+-- NOT NULL: tanggal_kunjungan, nama_destinasi, jumlah_pengunjung, harga_tiket, total_bayar
+-- CHECK: jumlah_pengunjung > 0, harga_tiket >= 0, total_bayar >= 0
